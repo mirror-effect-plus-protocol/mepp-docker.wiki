@@ -1,5 +1,7 @@
 Welcome to the mepp-docker wiki!
 
+# DRAFT, to be completed
+
 ## Useful commands
 
 - Prepare the database
@@ -10,31 +12,17 @@ Welcome to the mepp-docker wiki!
   (mepp) computer:mepp user$ python manage.py migrate
   ```
 
-
-  The database can be easily populated with the management command `mock_data`.
+- The database can be easily populated with the management command `mock_data`.
 
   ```shell
   (mepp) computer:mepp user$ python manage.py mock_data
   ```
-   
-
     
   _Notes: The DB must be empty prior to run the management command.  
   If you already a DB, please delete it first (i.e.: `rm .vols/db.sqlite3`), run `migrate` then `mock_data`._
 
-3. Staging / Production environment
 
-    A docker environment 
-
-
-
-## Commands
-
-### Start-up script
-
-
-
-### Manual commands
+## Manual commands
 
 1. Development
 
@@ -49,8 +37,6 @@ Welcome to the mepp-docker wiki!
     ```shell
     computer:mepp user$ yarn start
     ```
-   
-- Use 
 
 - Build front-end assets
 
